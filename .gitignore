@@ -1,0 +1,11 @@
+# Ignore Python compiled files
+__pycache__/
+*.pyc
+
+# Ignore potential test uploads locally
+server/storage/
+client/storage/
+
+# Ignore user's env overrides if they somehow put it here
+.env
+.ish_node.env
