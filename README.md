@@ -28,7 +28,7 @@ To use this setup securely, we separate the logic from your IP address.
  1. **Set up your environment variables:**
    Copy the example config to your home directory and add your iPhone's Tailscale IP:
    ```bash
-   cp client/.env.example ~/.ish_node.env
+   cp .env.example ~/.ish_node.env
    nano ~/.ish_node.env
    
    ```
